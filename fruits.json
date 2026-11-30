@@ -554,7 +554,7 @@
   },
   {
     "name": "Galaxy Kitsune",
-    "value": 10360000000,
+    "value": 8970000000,
     "imageName": "kitsune",
     "rarity": "Mythical",
     "demand": 5,
@@ -563,7 +563,7 @@
   },
   {
     "name": "Crimson Kitsune",
-    "value": 7340000000,
+    "value": 6400000000,
     "imageName": "kitsune",
     "rarity": "Mythical",
     "demand": 5,
@@ -572,7 +572,7 @@
   },
   {
     "name": "Ember Dragon",
-    "value": 6820000000,
+    "value": 5970000000,
     "imageName": "dragon",
     "rarity": "Mythical",
     "demand": 5,
@@ -581,34 +581,34 @@
   },
   {
     "name": "Purple Lightning",
-    "value": 6200000000,
+    "value": 4780000000,
     "imageName": "rumble",
     "rarity": "Mythical",
-    "demand": 5,
+    "demand": 4,
     "trend": "stable",
     "category": "Skin"
   },
   {
     "name": "West Dragon",
-    "value": 3010000000,
+    "value": 3660000000,
     "imageName": "dragon",
     "rarity": "Mythical",
-    "demand": 5,
+    "demand": 4,
     "trend": "stable",
     "category": "Skin"
   },
   {
     "name": "East Dragon",
-    "value": 2510000000,
+    "value": 3130000000,
     "imageName": "dragon",
     "rarity": "Mythical",
-    "demand": 5,
+    "demand": 4,
     "trend": "stable",
     "category": "Skin"
   },
   {
     "name": "Super Spirit Pain",
-    "value": 2770000000,
+    "value": 2670000000,
     "imageName": "pain",
     "rarity": "Mythical",
     "demand": 5,
@@ -617,17 +617,17 @@
   },
   {
     "name": "Arcsteel Magnet",
-    "value": 2150000000,
+    "value": 2470000000,
     "imageName": "magnet",
     "rarity": "Mythical",
-    "demand": 5,
+    "demand": 4,
     "trend": "stable",
     "category": "Skin",
     "imageURL": "https://raw.githubusercontent.com/hnajid/blox-fruits-data/main/images/magnet.png"
   },
   {
     "name": "Divine Portal",
-    "value": 2060000000,
+    "value": 600000000,
     "imageName": "portal",
     "rarity": "Mythical",
     "demand": 4,
@@ -636,7 +636,7 @@
   },
   {
     "name": "Red Lightning",
-    "value": 2010000000,
+    "value": 1000000000,
     "imageName": "rumble",
     "rarity": "Mythical",
     "demand": 4,
@@ -645,17 +645,17 @@
   },
   {
     "name": "Dog Blade",
-    "value": 1690000000,
+    "value": 1600000000,
     "imageName": "blade",
     "rarity": "Mythical",
-    "demand": 4,
+    "demand": 3,
     "trend": "stable",
     "category": "Skin",
     "imageURL": "https://raw.githubusercontent.com/hnajid/blox-fruits-data/main/images/blade.png"
   },
   {
     "name": "Runic Fiend",
-    "value": 1530000000,
+    "value": 1690000000,
     "imageName": "yeti",
     "rarity": "Mythical",
     "demand": 3,
@@ -664,7 +664,7 @@
   },
   {
     "name": "Fiend Yeti",
-    "value": 1030000000,
+    "value": 812500000,
     "imageName": "yeti",
     "rarity": "Mythical",
     "demand": 5,
@@ -673,7 +673,7 @@
   },
   {
     "name": "Werewolf Tiger",
-    "value": 986660000,
+    "value": 752500000,
     "imageName": "leopard",
     "rarity": "Mythical",
     "demand": 4,
@@ -682,7 +682,7 @@
   },
   {
     "name": "Celestial Pain",
-    "value": 956660000,
+    "value": 310000000,
     "imageName": "pain",
     "rarity": "Mythical",
     "demand": 5,
@@ -691,16 +691,16 @@
   },
   {
     "name": "Sadness Pain",
-    "value": 733330000,
+    "value": 510000000,
     "imageName": "pain",
     "rarity": "Mythical",
-    "demand": 5,
+    "demand": 4,
     "trend": "stable",
     "category": "Skin"
   },
   {
     "name": "Azura Bomb",
-    "value": 496660000,
+    "value": 426660000,
     "imageName": "bomb",
     "rarity": "Mythical",
     "demand": 4,
@@ -709,7 +709,7 @@
   },
   {
     "name": "Nuclear Bomb",
-    "value": 475000000,
+    "value": 415000000,
     "imageName": "bomb",
     "rarity": "Mythical",
     "demand": 3,
@@ -718,7 +718,7 @@
   },
   {
     "name": "Thermite Bomb",
-    "value": 428330000,
+    "value": 398330000,
     "imageName": "bomb",
     "rarity": "Mythical",
     "demand": 3,
@@ -727,7 +727,7 @@
   },
   {
     "name": "Frustration Pain",
-    "value": 360830000,
+    "value": 290000000,
     "imageName": "pain",
     "rarity": "Mythical",
     "demand": 3,
@@ -736,7 +736,7 @@
   },
   {
     "name": "Matrix Eagle",
-    "value": 325000000,
+    "value": 244160000,
     "imageName": "falcon",
     "rarity": "Mythical",
     "demand": 4,
@@ -755,7 +755,7 @@
   },
   {
     "name": "Requiem Eagle",
-    "value": 213330000,
+    "value": 153330000,
     "imageName": "falcon",
     "rarity": "Mythical",
     "demand": 4,
@@ -764,7 +764,7 @@
   },
   {
     "name": "Green Lightning",
-    "value": 195000000,
+    "value": 185000000,
     "imageName": "rumble",
     "rarity": "Mythical",
     "demand": 4,
@@ -773,7 +773,7 @@
   },
   {
     "name": "Rose Quartz Diamond",
-    "value": 190830000,
+    "value": 144160000,
     "imageName": "diamond",
     "rarity": "Mythical",
     "demand": 4,
@@ -782,7 +782,7 @@
   },
   {
     "name": "Emerald Diamond",
-    "value": 164160000,
+    "value": 117500000,
     "imageName": "diamond",
     "rarity": "Mythical",
     "demand": 4,
@@ -791,7 +791,7 @@
   },
   {
     "name": "Yellow Lightning",
-    "value": 130000000,
+    "value": 1070000000,
     "imageName": "rumble",
     "rarity": "Mythical",
     "demand": 4,
@@ -800,7 +800,7 @@
   },
   {
     "name": "Ruby Diamond",
-    "value": 90830000,
+    "value": 70830000,
     "imageName": "diamond",
     "rarity": "Mythical",
     "demand": 4,
@@ -809,7 +809,7 @@
   },
   {
     "name": "Hellfire Gas",
-    "value": 85000000,
+    "value": 83330000,
     "imageName": "gas",
     "rarity": "Mythical",
     "demand": 3,
@@ -818,7 +818,7 @@
   },
   {
     "name": "Torment Pain",
-    "value": 83330000,
+    "value": 66660000,
     "imageName": "pain",
     "rarity": "Mythical",
     "demand": 4,
@@ -827,7 +827,7 @@
   },
   {
     "name": "Glacier Eagle",
-    "value": 23330000,
+    "value": 16660000,
     "imageName": "falcon",
     "rarity": "Mythical",
     "demand": 2,
@@ -839,13 +839,13 @@
     "value": 20830000,
     "imageName": "ghost",
     "rarity": "Mythical",
-    "demand": 3,
+    "demand": 2,
     "trend": "stable",
     "category": "Skin"
   },
   {
     "name": "Celebration Bomb",
-    "value": 13330000,
+    "value": 8330000,
     "imageName": "bomb",
     "rarity": "Mythical",
     "demand": 2,
@@ -854,7 +854,7 @@
   },
   {
     "name": "Topaz Diamond",
-    "value": 10830000,
+    "value": 82500000,
     "imageName": "diamond",
     "rarity": "Mythical",
     "demand": 2,
@@ -866,14 +866,14 @@
     "value": 10000000,
     "imageName": "blade",
     "rarity": "Mythical",
-    "demand": 2,
+    "demand": 1,
     "trend": "stable",
     "category": "Skin",
     "imageURL": "https://raw.githubusercontent.com/hnajid/blox-fruits-data/main/images/blade.png"
   },
   {
     "name": "Fruit Notifier",
-    "value": 3360000000,
+    "value": 3990000000,
     "imageName": "fruit-notifier",
     "rarity": "Legendary",
     "demand": 4,
@@ -883,7 +883,7 @@
   },
   {
     "name": "3x Mythical Scroll",
-    "value": 1190000000,
+    "value": 975000000,
     "imageName": "3x-mythical-scroll",
     "rarity": "Legendary",
     "demand": 3,
@@ -893,7 +893,7 @@
   },
   {
     "name": "Dark Blade",
-    "value": 1080000000,
+    "value": 1070000000,
     "imageName": "dark-blade",
     "rarity": "Legendary",
     "demand": 4,
@@ -903,7 +903,7 @@
   },
   {
     "name": "5x Legendary Scroll",
-    "value": 490000000,
+    "value": 620000000,
     "imageName": "5x-legendary-scroll",
     "rarity": "Legendary",
     "demand": 2,
@@ -923,7 +923,7 @@
   },
   {
     "name": "2x Money",
-    "value": 393330000,
+    "value": 400000000,
     "imageName": "2x-money",
     "rarity": "Legendary",
     "demand": 4,
@@ -933,7 +933,7 @@
   },
   {
     "name": "+1 Fruit Storage",
-    "value": 351660000,
+    "value": 343750000,
     "imageName": "+1-fruit-storage",
     "rarity": "Legendary",
     "demand": 4,
@@ -943,7 +943,7 @@
   },
   {
     "name": "2x Boss Drops",
-    "value": 278330000,
+    "value": 275000000,
     "imageName": "2x-boss-drops",
     "rarity": "Legendary",
     "demand": 3,
@@ -953,7 +953,7 @@
   },
   {
     "name": "Fast Boats",
-    "value": 261660000,
+    "value": 301660000,
     "imageName": "fast-boats",
     "rarity": "Legendary",
     "demand": 3,
