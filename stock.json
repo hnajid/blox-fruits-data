@@ -1,20 +1,17 @@
 {
-  "updatedAt": "2026-11-30T00:01:00Z",
+  "updatedAt": "2026-11-30T06:00:00Z",
   "normal": [
-    "Smoke",
-    "Spike",
     "Flame",
-    "Ice",
-    "Dark",
     "Light",
-    "Portal"
+    "Rubber",
+    "Buddha"
   ],
   "mirage": [
     "Spring",
-    "Pain",
-    "Sand",
-    "Ice",
-    "Blade"
+    "Dark",
+    "Eagle",
+    "Diamond",
+    "Light"
   ],
   "normalEveryHours": 4,
   "mirageEveryHours": 2
