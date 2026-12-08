@@ -1,5 +1,10 @@
 [
   {
+    "code": "SUB2GAMERROBOT_RESET1",
+    "reward": "Stat Reset",
+    "isActive": true
+  },
+  {
     "code": "EASTEREXP",
     "reward": "2x EXP (20 min)",
     "isActive": true
@@ -95,6 +100,11 @@
     "isActive": true
   },
   {
+    "code": "SUB2GAMERROBOT_EXP1",
+    "reward": "2x EXP (30 min)",
+    "isActive": true
+  },
+  {
     "code": "LIGHTNINGABUSE",
     "reward": "Expired",
     "isActive": false
@@ -111,11 +121,6 @@
   },
   {
     "code": "NOMOREHACK",
-    "reward": "Expired",
-    "isActive": false
-  },
-  {
-    "code": "SUB2GAMERROBOT_EXP1",
     "reward": "Expired",
     "isActive": false
   },

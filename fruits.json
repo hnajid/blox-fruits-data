@@ -61,7 +61,8 @@
     "category": "Fruit",
     "type": "Natural",
     "beli": 3000000,
-    "robux": 2450
+    "robux": 2450,
+    "trend": "stable"
   },
   {
     "name": "Tiger",
@@ -73,7 +74,8 @@
     "category": "Fruit",
     "type": "Beast",
     "beli": 5000000,
-    "robux": 3000
+    "robux": 3000,
+    "trend": "stable"
   },
   {
     "name": "Yeti",
@@ -85,7 +87,8 @@
     "category": "Fruit",
     "type": "Beast",
     "beli": 8000000,
-    "robux": 3000
+    "robux": 3000,
+    "trend": "stable"
   },
   {
     "name": "Gas",
@@ -97,7 +100,8 @@
     "category": "Fruit",
     "type": "Elemental",
     "beli": 3200000,
-    "robux": 2500
+    "robux": 2500,
+    "trend": "stable"
   },
   {
     "name": "Dough",
@@ -109,7 +113,8 @@
     "category": "Fruit",
     "type": "Elemental",
     "beli": 2800000,
-    "robux": 2400
+    "robux": 2400,
+    "trend": "stable"
   },
   {
     "name": "T-Rex",
@@ -200,7 +205,8 @@
     "category": "Fruit",
     "type": "Natural",
     "beli": 1900000,
-    "robux": 2000
+    "robux": 2000,
+    "trend": "stable"
   },
   {
     "name": "Buddha",
@@ -212,7 +218,8 @@
     "category": "Fruit",
     "type": "Beast",
     "beli": 1200000,
-    "robux": 1650
+    "robux": 1650,
+    "trend": "stable"
   },
   {
     "name": "Shadow",
@@ -316,7 +323,8 @@
     "category": "Fruit",
     "type": "Elemental",
     "beli": 960000,
-    "robux": 1300
+    "robux": 1300,
+    "trend": "stable"
   },
   {
     "name": "Quake",
@@ -354,7 +362,8 @@
     "category": "Fruit",
     "type": "Natural",
     "beli": 940000,
-    "robux": 1275
+    "robux": 1275,
+    "trend": "stable"
   },
   {
     "name": "Light",
@@ -558,7 +567,7 @@
     "imageName": "kitsune",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -567,7 +576,7 @@
     "imageName": "kitsune",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -576,7 +585,7 @@
     "imageName": "dragon",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -585,7 +594,7 @@
     "imageName": "rumble",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -594,7 +603,7 @@
     "imageName": "dragon",
     "rarity": "Mythical",
     "demand": 5,
-    "trend": "stable",
+    "trend": "down",
     "category": "Skin"
   },
   {
@@ -603,7 +612,7 @@
     "imageName": "dragon",
     "rarity": "Mythical",
     "demand": 5,
-    "trend": "stable",
+    "trend": "down",
     "category": "Skin"
   },
   {
@@ -612,7 +621,7 @@
     "imageName": "pain",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -631,7 +640,7 @@
     "imageName": "portal",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -640,7 +649,7 @@
     "imageName": "rumble",
     "rarity": "Mythical",
     "demand": 3,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -649,7 +658,7 @@
     "imageName": "blade",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "down",
     "category": "Skin",
     "imageURL": "https://raw.githubusercontent.com/hnajid/blox-fruits-data/main/images/blade.png"
   },
@@ -659,7 +668,7 @@
     "imageName": "yeti",
     "rarity": "Mythical",
     "demand": 3,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -668,7 +677,7 @@
     "imageName": "yeti",
     "rarity": "Mythical",
     "demand": 5,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -677,7 +686,7 @@
     "imageName": "leopard",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -686,7 +695,7 @@
     "imageName": "pain",
     "rarity": "Mythical",
     "demand": 5,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -695,7 +704,7 @@
     "imageName": "pain",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -704,7 +713,7 @@
     "imageName": "bomb",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -713,7 +722,7 @@
     "imageName": "bomb",
     "rarity": "Mythical",
     "demand": 3,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -722,7 +731,7 @@
     "imageName": "bomb",
     "rarity": "Mythical",
     "demand": 3,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -731,7 +740,7 @@
     "imageName": "pain",
     "rarity": "Mythical",
     "demand": 3,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -740,7 +749,7 @@
     "imageName": "falcon",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -759,7 +768,7 @@
     "imageName": "falcon",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -768,7 +777,7 @@
     "imageName": "rumble",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -777,7 +786,7 @@
     "imageName": "diamond",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -786,7 +795,7 @@
     "imageName": "diamond",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -795,7 +804,7 @@
     "imageName": "rumble",
     "rarity": "Mythical",
     "demand": 5,
-    "trend": "stable",
+    "trend": "down",
     "category": "Skin"
   },
   {
@@ -804,7 +813,7 @@
     "imageName": "diamond",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -822,7 +831,7 @@
     "imageName": "pain",
     "rarity": "Mythical",
     "demand": 4,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -831,7 +840,7 @@
     "imageName": "falcon",
     "rarity": "Mythical",
     "demand": 2,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -849,7 +858,7 @@
     "imageName": "bomb",
     "rarity": "Mythical",
     "demand": 2,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin"
   },
   {
@@ -858,7 +867,7 @@
     "imageName": "diamond",
     "rarity": "Mythical",
     "demand": 2,
-    "trend": "stable",
+    "trend": "down",
     "category": "Skin"
   },
   {
@@ -867,7 +876,7 @@
     "imageName": "blade",
     "rarity": "Mythical",
     "demand": 1,
-    "trend": "stable",
+    "trend": "up",
     "category": "Skin",
     "imageURL": "https://raw.githubusercontent.com/hnajid/blox-fruits-data/main/images/blade.png"
   },
@@ -877,7 +886,7 @@
     "imageName": "fruit-notifier",
     "rarity": "Legendary",
     "demand": 4,
-    "trend": "stable",
+    "trend": "down",
     "category": "Gamepass",
     "icon": "bell.badge.fill"
   },
@@ -897,7 +906,7 @@
     "imageName": "dark-blade",
     "rarity": "Legendary",
     "demand": 4,
-    "trend": "stable",
+    "trend": "down",
     "category": "Gamepass",
     "icon": "bolt.horizontal.fill"
   },
@@ -907,7 +916,7 @@
     "imageName": "5x-legendary-scroll",
     "rarity": "Legendary",
     "demand": 2,
-    "trend": "stable",
+    "trend": "down",
     "category": "Gamepass",
     "icon": "scroll"
   },
@@ -917,7 +926,7 @@
     "imageName": "2x-mastery",
     "rarity": "Legendary",
     "demand": 4,
-    "trend": "stable",
+    "trend": "down",
     "category": "Gamepass",
     "icon": "bolt.fill"
   },
@@ -927,7 +936,7 @@
     "imageName": "2x-money",
     "rarity": "Legendary",
     "demand": 4,
-    "trend": "stable",
+    "trend": "down",
     "category": "Gamepass",
     "icon": "dollarsign.circle.fill"
   },
@@ -937,7 +946,7 @@
     "imageName": "+1-fruit-storage",
     "rarity": "Legendary",
     "demand": 4,
-    "trend": "stable",
+    "trend": "down",
     "category": "Gamepass",
     "icon": "archivebox.fill"
   },
@@ -947,7 +956,7 @@
     "imageName": "2x-boss-drops",
     "rarity": "Legendary",
     "demand": 3,
-    "trend": "stable",
+    "trend": "down",
     "category": "Gamepass",
     "icon": "gift.fill"
   },
@@ -957,7 +966,7 @@
     "imageName": "fast-boats",
     "rarity": "Legendary",
     "demand": 3,
-    "trend": "stable",
+    "trend": "down",
     "category": "Gamepass",
     "icon": "sailboat.fill"
   }

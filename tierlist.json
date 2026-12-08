@@ -1,6 +1,6 @@
 {
-  "updated": "2026-06-17",
-  "source": "allthings.how (Update 30 Magnet added by us)",
+  "updated": "2026-12-08",
+  "source": "allthings.how + pockettactics.com (Dec 2026 check; Ghost placed by us)",
   "tiers": [
     {
       "tier": "S",
@@ -14,7 +14,8 @@
         "Spirit",
         "Mammoth",
         "Yeti",
-        "Magnet"
+        "Magnet",
+        "Dark"
       ]
     },
     {
@@ -27,7 +28,11 @@
         "Magma",
         "Pain",
         "T-Rex",
-        "Venom"
+        "Venom",
+        "Creation",
+        "Spider",
+        "Flame",
+        "Eagle"
       ]
     },
     {
@@ -39,7 +44,8 @@
         "Quake",
         "Phoenix",
         "Shadow",
-        "Sound"
+        "Sound",
+        "Diamond"
       ]
     },
     {
@@ -49,7 +55,8 @@
         "Rubber",
         "Smoke",
         "Blade",
-        "Sand"
+        "Sand",
+        "Ghost"
       ]
     },
     {
