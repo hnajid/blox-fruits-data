@@ -105,6 +105,11 @@
     "isActive": true
   },
   {
+    "code": "Starcodeheo",
+    "reward": "2x EXP (20 min)",
+    "isActive": true
+  },
+  {
     "code": "LIGHTNINGABUSE",
     "reward": "Expired",
     "isActive": false
@@ -151,6 +156,26 @@
   },
   {
     "code": "ADMINHACKED",
+    "reward": "Expired",
+    "isActive": false
+  },
+  {
+    "code": "WildDares",
+    "reward": "Expired",
+    "isActive": false
+  },
+  {
+    "code": "GetPranked",
+    "reward": "Expired",
+    "isActive": false
+  },
+  {
+    "code": "BossBuild",
+    "reward": "Expired",
+    "isActive": false
+  },
+  {
+    "code": "BanExploit",
     "reward": "Expired",
     "isActive": false
   }
