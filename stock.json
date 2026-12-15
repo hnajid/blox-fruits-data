@@ -1,23 +1,20 @@
 {
-  "updatedAt": "2026-12-14T18:21:25Z",
+  "updatedAt": "2026-12-15T20:21:22Z",
   "normal": [
     "Rocket",
     "Spin",
-    "Blade",
-    "Flame",
-    "Rubber",
-    "Magma",
-    "Love"
+    "Spike",
+    "Creation"
   ],
   "mirage": [
     "Rocket",
     "Spin",
     "Blade",
-    "Spring",
-    "Bomb",
+    "Smoke",
     "Flame",
-    "Buddha",
-    "Sound"
+    "Light",
+    "Pain",
+    "Gravity"
   ],
   "normalEveryHours": 4,
   "mirageEveryHours": 2
