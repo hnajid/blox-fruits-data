@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:15:00Z",
+  "updatedAt": "2026-12-18T22:11:22Z",
   "normal": [
     "Rocket",
     "Spin",
@@ -15,10 +15,11 @@
     "Rocket",
     "Spin",
     "Blade",
-    "Spring",
-    "Smoke",
+    "Bomb",
     "Flame",
-    "Rubber"
+    "Dark",
+    "Rubber",
+    "Creation"
   ],
   "normalEveryHours": 4,
   "mirageEveryHours": 2
