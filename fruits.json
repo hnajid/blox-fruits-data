@@ -553,8 +553,16 @@
     "robux": 50
   },
   {
+    "name": "Frostbound North Dragon",
+    "value": 12525000000,
+    "imageName": "dragon",
+    "rarity": "Mythical",
+    "demand": 5,
+    "category": "Skin"
+  },
+  {
     "name": "Galaxy Kitsune",
-    "value": 10590000000,
+    "value": 10430000000,
     "imageName": "kitsune",
     "rarity": "Mythical",
     "demand": 5,
@@ -563,7 +571,7 @@
   },
   {
     "name": "Crimson Kitsune",
-    "value": 7820000000,
+    "value": 7662500000,
     "imageName": "kitsune",
     "rarity": "Mythical",
     "demand": 4,
@@ -572,10 +580,10 @@
   },
   {
     "name": "Ember Dragon",
-    "value": 7410000000,
+    "value": 7272500000,
     "imageName": "dragon",
     "rarity": "Mythical",
-    "demand": 5,
+    "demand": 4,
     "trend": "stable",
     "category": "Skin"
   },
@@ -590,19 +598,19 @@
   },
   {
     "name": "West Dragon",
-    "value": 3170000000,
+    "value": 3217500000,
     "imageName": "dragon",
     "rarity": "Mythical",
-    "demand": 4,
+    "demand": 5,
     "trend": "stable",
     "category": "Skin"
   },
   {
     "name": "East Dragon",
-    "value": 2690000000,
+    "value": 2712500000,
     "imageName": "dragon",
     "rarity": "Mythical",
-    "demand": 4,
+    "demand": 5,
     "trend": "stable",
     "category": "Skin"
   },
@@ -673,10 +681,10 @@
   },
   {
     "name": "Werewolf Tiger",
-    "value": 992500000,
+    "value": 962500000,
     "imageName": "leopard",
     "rarity": "Mythical",
-    "demand": 5,
+    "demand": 3,
     "trend": "stable",
     "category": "Skin"
   },
@@ -755,10 +763,10 @@
   },
   {
     "name": "Requiem Eagle",
-    "value": 180000000,
+    "value": 113333333,
     "imageName": "falcon",
     "rarity": "Mythical",
-    "demand": 3,
+    "demand": 2,
     "trend": "stable",
     "category": "Skin"
   },

@@ -1,5 +1,10 @@
 [
   {
+    "code": "LIGHTNINGABUSE",
+    "reward": "2x EXP (20 min)",
+    "isActive": true
+  },
+  {
     "code": "SUB2GAMERROBOT_RESET1",
     "reward": "Stat Reset",
     "isActive": true
@@ -108,11 +113,6 @@
     "code": "Starcodeheo",
     "reward": "2x EXP (20 min)",
     "isActive": true
-  },
-  {
-    "code": "LIGHTNINGABUSE",
-    "reward": "Expired",
-    "isActive": false
   },
   {
     "code": "ADMINFIGHT",
